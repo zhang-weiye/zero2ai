@@ -1,2 +1,11 @@
+# environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+
+
+# virtual environment
 .venv
 venv/
